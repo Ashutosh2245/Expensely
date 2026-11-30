@@ -1,4 +1,4 @@
-# 💳 EXPENSELY — Smart Expense Splitting & Collaborative SaaS Platform
+# 💳 EXPENSELY — The Smart Expense Splitting & Collaborative SaaS Platform
 
 <div align="center">
 
